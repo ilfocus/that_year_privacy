@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f4f4f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0c0c0d" media="(prefers-color-scheme: dark)">
+  <title>隐私政策 · 那年 That Year</title>
+  <meta name="description" content="那年 · That Year 隐私政策：不设账号、不联网、不上传照片或视频、不接入第三方广告或统计 SDK、不追踪用户。收藏、待删标记与浏览进度仅保存在设备本地。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%232A2A2E'/%3E%3Crect%20x='14'%20y='14'%20width='36'%20height='36'%20rx='9'%20fill='%23E8E8EA'/%3E%3Crect%20x='21'%20y='21'%20width='22'%20height='22'%20rx='4'%20fill='%232A2A2E'/%3E%3Cpath%20d='M21%2036c8%200%2012-2%2022-5v6a3%203%200%200%201-3%203H24a3%203%200%200%201-3-3z'%20fill='%23D4A35C'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f4f2;
+      --bg-elev: #fcfcfa;
+      --surface: #ffffff;
+      --surface-2: #fafaf8;
+      --fill: #efefec;
+      --ink: #151514;
+      --ink-2: #4c4c49;
+      --ink-3: #6b6b63;
+      --separator: rgba(20, 20, 18, .09);
+      --separator-strong: rgba(20, 20, 18, .17);
+      --accent: #8a5a2b;
+      --accent-strong: #754a22;
+      --accent-fill: #8a5a2b;
+      --accent-on: #fff9f0;
+      --accent-soft: rgba(138, 90, 43, .10);
+      --danger: #b04532;
+      --danger-soft: rgba(176, 69, 50, .09);
+      --focus: #8a5a2b;
+      --header: rgba(244, 244, 242, .86);
+      --wash: rgba(20, 20, 18, .035);
+      --shadow-soft: 0 1px 2px rgba(20, 20, 18, .05), 0 14px 34px -22px rgba(20, 20, 18, .25);
+      --radius: 16px;
+      --wrap: 1120px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c0c0d;
+        --bg-elev: #141415;
+        --surface: #1a1a1c;
+        --surface-2: #202023;
+        --fill: #27272a;
+        --ink: #f4f1eb;
+        --ink-2: #b9b5ad;
+        --ink-3: #8e8a82;
+        --separator: rgba(255, 255, 255, .10);
+        --separator-strong: rgba(255, 255, 255, .20);
+        --accent: #e0a960;
+        --accent-strong: #edbb79;
+        --accent-fill: #d7a159;
+        --accent-on: #1c1408;
+        --accent-soft: rgba(224, 169, 96, .14);
+        --danger: #e58f79;
+        --danger-soft: rgba(229, 143, 121, .13);
+        --focus: #e0a960;
+        --header: rgba(12, 12, 13, .84);
+        --wash: rgba(255, 255, 255, .035);
+        --shadow-soft: 0 1px 2px rgba(0, 0, 0, .22), 0 14px 34px -18px rgba(0, 0, 0, .55);
+      }
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(58rem 42rem at 88% -8%, var(--accent-soft), transparent 64%),
+        radial-gradient(48rem 34rem at -12% 42%, var(--wash), transparent 70%);
+    }
+    ::selection { background: var(--accent); color: var(--accent-on); }
+    a {
+      color: var(--accent-strong);
+      text-decoration-line: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: .2em;
+    }
+    a:hover { color: var(--accent); }
+    :focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; border-radius: 4px; }
+    img, svg { display: block; max-width: 100%; }
+    p, h1, h2, h3, ul, ol { margin-top: 0; }
+    h1, h2, h3 { text-wrap: balance; }
+    .wrap { width: min(var(--wrap), calc(100% - 48px)); margin-inline: auto; }
+    .skip-link {
+      position: fixed;
+      left: 16px;
+      top: -72px;
+      z-index: 100;
+      padding: 10px 16px;
+      border-radius: 9px;
+      background: var(--ink);
+      color: var(--bg);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .skip-link:focus { top: 12px; }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--header);
+      border-bottom: 1px solid var(--separator);
+      -webkit-backdrop-filter: saturate(180%) blur(20px);
+      backdrop-filter: saturate(180%) blur(20px);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      min-height: 72px;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 11px; min-height: 44px; color: var(--ink); text-decoration: none; flex: none; }
+    .brand:hover { color: var(--ink); }
+    .brand-mark { width: 36px; height: 36px; border-radius: 10px; box-shadow: 0 1px 2px rgba(20, 20, 18, .16); flex: none; }
+    .brand-text { display: grid; line-height: 1.15; gap: 2px; }
+    .brand-text strong { font-size: 15px; font-weight: 650; letter-spacing: .04em; }
+    .brand-text small { color: var(--ink-3); font-size: 9px; font-weight: 600; letter-spacing: .22em; }
+    .site-nav { display: flex; align-items: center; gap: 2px; }
+    .site-nav a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 13px;
+      border-radius: 999px;
+      color: var(--ink-2);
+      font-size: 14px;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background-color .18s ease, color .18s ease;
+    }
+    .site-nav a:hover { background: var(--fill); color: var(--ink); }
+    .site-nav a[aria-current="page"] { background: var(--accent-soft); color: var(--accent-strong); font-weight: 600; }
+
+    /* Shared type */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin: 0;
+      color: var(--ink-3);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before { content: ""; width: 24px; height: 1px; background: var(--accent); flex: none; }
+    .nowrap { white-space: nowrap; }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 0 18px;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background-color .18s ease, border-color .18s ease, color .18s ease, transform .18s ease;
+    }
+    .button:hover { transform: translateY(-1px); }
+    .button.primary { background: var(--accent-fill); color: var(--accent-on); }
+    .button.primary:hover { background: var(--accent-strong); color: var(--accent-on); }
+    .button.secondary { background: var(--surface); border-color: var(--separator-strong); color: var(--ink); }
+    .button.secondary:hover { background: var(--surface-2); color: var(--ink); }
+
+    /* Page hero */
+    .page-hero { padding: clamp(56px, 8vw, 98px) 0 clamp(34px, 5vw, 56px); border-bottom: 1px solid var(--separator); }
+    .page-hero h1 {
+      max-width: 12em;
+      margin: 16px 0 20px;
+      font-size: clamp(2.4rem, 5.2vw, 4.35rem);
+      font-weight: 600;
+      line-height: 1.12;
+      letter-spacing: -.035em;
+    }
+    .page-hero h1 .accent { color: var(--accent); }
+    .page-hero .lede { max-width: 46em; margin: 0; font-size: clamp(16px, 1.8vw, 19px); line-height: 1.82; }
+    .page-meta { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 24px 0 0; padding: 0; list-style: none; color: var(--ink-3); font-size: 12.5px; }
+    .page-meta li { display: inline-flex; align-items: center; gap: 8px; }
+    .page-meta li::before { content: ""; width: 4px; height: 4px; border-radius: 50%; background: var(--accent); flex: none; }
+    .summary-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 11px; margin-top: 30px; }
+    .summary-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 15px 15px 14px;
+      border: 1px solid var(--separator);
+      border-radius: 14px;
+      background: var(--surface);
+    }
+    .summary-check {
+      display: grid;
+      place-items: center;
+      width: 21px;
+      height: 21px;
+      flex: none;
+      margin-top: 1px;
+      border-radius: 50%;
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .summary-item strong { display: block; color: var(--ink); font-size: 13.5px; line-height: 1.5; }
+    .summary-item span:not(.summary-check) { display: block; color: var(--ink-3); font-size: 12px; line-height: 1.55; }
+
+    /* Policy layout */
+    .policy-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 252px;
+      gap: clamp(40px, 7vw, 84px);
+      align-items: start;
+      padding: clamp(40px, 6vw, 72px) 0 8px;
+    }
+    .policy-content { max-width: 770px; min-width: 0; }
+    .policy-content section { padding-bottom: 36px; margin-bottom: 36px; border-bottom: 1px solid var(--separator); scroll-margin-top: 96px; }
+    .policy-content section:last-child { padding-bottom: 0; margin-bottom: 0; border-bottom: 0; }
+    .policy-content h2 {
+      display: flex;
+      align-items: baseline;
+      gap: 11px;
+      margin: 0 0 15px;
+      font-size: clamp(21px, 2.6vw, 27px);
+      font-weight: 600;
+      line-height: 1.4;
+      letter-spacing: -.02em;
+    }
+    .sec-no { color: var(--accent); font-size: 11px; font-weight: 600; letter-spacing: .14em; font-variant-numeric: tabular-nums; }
+    .policy-content h3 { margin: 23px 0 8px; font-size: 16px; font-weight: 600; line-height: 1.55; }
+    .policy-content p { margin: 0 0 14px; color: var(--ink-2); font-size: 15.5px; line-height: 1.86; }
+    .policy-content p:last-child { margin-bottom: 0; }
+    .policy-content strong { color: var(--ink); font-weight: 600; }
+    .policy-content ul { margin: 0 0 16px; padding-left: 1.2em; color: var(--ink-2); font-size: 15.5px; line-height: 1.85; }
+    .policy-content li { margin: 7px 0; padding-left: 2px; }
+    .policy-content li::marker { color: var(--accent); }
+    .policy-content code {
+      padding: .14em .38em;
+      border: 1px solid var(--separator);
+      border-radius: 5px;
+      background: var(--surface-2);
+      color: var(--ink);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: .9em;
+      overflow-wrap: anywhere;
+    }
+    .check-list { list-style: none; padding: 0 !important; }
+    .check-list li { position: relative; padding-left: 27px; }
+    .check-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: .18em;
+      display: grid;
+      place-items: center;
+      width: 17px;
+      height: 17px;
+      border-radius: 50%;
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+      font-size: 10px;
+      font-weight: 700;
+      line-height: 1;
+    }
+    .callout {
+      margin: 22px 0;
+      padding: 17px 19px;
+      border: 1px solid var(--separator);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 13px 13px 0;
+      background: var(--accent-soft);
+      color: var(--ink);
+      font-size: 14.5px;
+      line-height: 1.82;
+    }
+    .callout strong { font-weight: 600; }
+    .data-table { width: 100%; margin: 20px 0 18px; border-collapse: collapse; font-size: 14px; line-height: 1.7; }
+    .data-table th, .data-table td { padding: 13px 0; border-bottom: 1px solid var(--separator); text-align: left; vertical-align: top; }
+    .data-table th { width: 27%; padding-right: 18px; color: var(--ink); font-weight: 600; }
+    .data-table td { color: var(--ink-2); }
+    .data-table tr:last-child th, .data-table tr:last-child td { border-bottom: 0; }
+    .contact-card {
+      margin-top: 20px;
+      padding: 22px;
+      border: 1px solid var(--separator);
+      border-radius: 18px;
+      background: var(--surface);
+      box-shadow: var(--shadow-soft);
+    }
+    .contact-card p { margin-bottom: 14px; font-size: 14.5px; }
+    .contact-email {
+      display: inline-block;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 15px;
+      font-weight: 600;
+      overflow-wrap: anywhere;
+    }
+    .contact-note { margin-top: 14px !important; margin-bottom: 0 !important; color: var(--ink-3) !important; font-size: 12.5px !important; line-height: 1.7 !important; }
+
+    /* Aside */
+    .policy-aside { position: sticky; top: 96px; display: grid; gap: 14px; min-width: 0; }
+    .aside-card { padding: 17px 18px; border: 1px solid var(--separator); border-radius: 15px; background: var(--surface); }
+    .aside-label { margin: 0 0 9px; color: var(--ink-3); font-size: 10.5px; font-weight: 600; letter-spacing: .15em; text-transform: uppercase; }
+    .toc { margin: 0; padding: 0; list-style: none; font-size: 12.5px; line-height: 1.45; }
+    .toc li + li { margin-top: 1px; }
+    .toc a { display: flex; gap: 8px; padding: 7px 0; color: var(--ink-2); text-decoration: none; }
+    .toc a:hover { color: var(--accent-strong); }
+    .toc .n { width: 17px; flex: none; color: var(--ink-3); font-size: 10px; font-variant-numeric: tabular-nums; }
+    .aside-fact { margin: 0; color: var(--ink-2); font-size: 12.5px; line-height: 1.8; }
+    .aside-fact strong { display: block; color: var(--ink); font-size: 14px; font-weight: 600; }
+    .aside-fact code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px; overflow-wrap: anywhere; }
+    .aside-card .button { width: 100%; min-height: 42px; margin-top: 11px; padding-inline: 12px; font-size: 13px; }
+
+    /* Footer */
+    .site-footer { margin-top: clamp(50px, 8vw, 90px); border-top: 1px solid var(--separator); padding: 34px 0 44px; }
+    .footer-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 26px; flex-wrap: wrap; }
+    .footer-brand { display: flex; align-items: center; gap: 11px; }
+    .footer-brand .brand-mark { width: 30px; height: 30px; border-radius: 8px; }
+    .footer-brand strong { display: block; font-size: 13px; font-weight: 600; letter-spacing: .04em; }
+    .footer-brand span { display: block; color: var(--ink-3); font-size: 12px; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 7px 20px; padding-top: 3px; font-size: 13px; }
+    .footer-links a { color: var(--ink-2); text-decoration: none; }
+    .footer-links a:hover { color: var(--accent-strong); text-decoration: underline; }
+    .footer-legal { margin: 26px 0 0; color: var(--ink-3); font-size: 12px; }
+
+    @media (max-width: 980px) {
+      .policy-layout { grid-template-columns: 1fr; gap: 28px; }
+      .policy-aside { position: static; order: -1; grid-template-columns: 1fr 1fr; align-items: start; }
+      .policy-aside .aside-card:first-child { grid-row: span 2; }
+      .summary-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 720px) {
+      .wrap { width: min(var(--wrap), calc(100% - 40px)); }
+      .header-inner { min-height: 64px; }
+      .brand-text small { display: none; }
+      .site-nav a { padding: 0 10px; font-size: 13px; }
+      .policy-aside { grid-template-columns: 1fr; }
+      .policy-aside .aside-card:first-child { grid-row: auto; }
+      .policy-aside .aside-card:not(:first-child) { display: none; }
+      .data-table, .data-table tbody, .data-table tr, .data-table th, .data-table td { display: block; width: 100%; }
+      .data-table thead { display: none; }
+      .data-table tr { padding: 13px 0; border-bottom: 1px solid var(--separator); }
+      .data-table tr:last-child { border-bottom: 0; }
+      .data-table th, .data-table td { padding: 0; border: 0; }
+      .data-table th { margin-bottom: 2px; }
+    }
+    @media (max-width: 520px) {
+      .wrap { width: calc(100% - 36px); }
+      .site-nav { gap: 0; }
+      .site-nav a { padding: 0 8px; font-size: 12.5px; }
+      .brand { gap: 8px; }
+      .brand-mark { width: 32px; height: 32px; }
+      .page-hero h1 { font-size: clamp(2.2rem, 11vw, 3.2rem); }
+      .summary-grid { gap: 9px; }
+      .summary-item { padding: 13px 12px; }
+      .policy-content p, .policy-content ul { font-size: 15px; }
+      .footer-row { display: block; }
+      .footer-links { margin-top: 20px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+      .button:hover { transform: none; }
+    }
+    @media print {
+      .site-header, .site-footer, .policy-aside, .skip-link { display: none !important; }
+      body { background: #fff; color: #000; }
+      body::before { display: none; }
+      .page-hero, .policy-layout { padding-top: 0; }
+      .policy-content section { break-inside: avoid; }
+      a { color: #000; }
+    }
+  </style>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="那年 · That Year 首页">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#2A2A2E"/>
+          <rect x="14" y="14" width="36" height="36" rx="9" fill="#E8E8EA"/>
+          <rect x="21" y="21" width="22" height="22" rx="4" fill="#2A2A2E"/>
+          <path d="M21 36c8 0 12-2 22-5v6a3 3 0 0 1-3 3H24a3 3 0 0 1-3-3z" fill="#D4A35C"/>
+        </svg>
+        <span class="brand-text"><strong>那年</strong><small>THAT YEAR</small></span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#top">首页</a>
+        <a href="#top" aria-current="page">隐私政策</a>
+        <a href="https://ilfocus.github.io/app_support/index.html">技术支持</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <header class="page-hero">
+        <p class="eyebrow">Privacy · 隐私政策</p>
+        <h1>你的照片，<span class="accent">只留在你的设备里。</span></h1>
+        <p class="lede">本政策说明「那年 · That Year」如何处理照片、权限与本地整理记录。核心只有一句：不设账号、<span class="nowrap">不联网</span>、不上传任何照片、视频或元数据、不接入第三方广告或统计 SDK，也不追踪你。</p>
+        <ul class="page-meta" aria-label="政策信息">
+          <li>最后更新：2026 年 12 月 3 日</li>
+          <li>生效日期：2026 年 12 月 3 日</li>
+          <li>适用产品：那年 · That Year</li>
+          <li>适用版本：1.0（1）</li>
+        </ul>
+
+        <div class="summary-grid" aria-label="隐私要点速览">
+          <div class="summary-item"><span class="summary-check" aria-hidden="true">✓</span><div><strong>不设账号</strong><span>无需注册或登录</span></div></div>
+          <div class="summary-item"><span class="summary-check" aria-hidden="true">✓</span><div><strong>不联网 · 不上传</strong><span>照片、视频与元数据</span></div></div>
+          <div class="summary-item"><span class="summary-check" aria-hidden="true">✓</span><div><strong>无广告与统计 SDK</strong><span>不接入第三方追踪</span></div></div>
+          <div class="summary-item"><span class="summary-check" aria-hidden="true">✓</span><div><strong>仅本机保存</strong><span>收藏、待删与浏览进度</span></div></div>
+        </div>
+      </header>
+
+      <div class="policy-layout">
+        <article class="policy-content">
+          <section id="scope">
+            <h2><span class="sec-no" aria-hidden="true">01</span>适用范围</h2>
+            <p>本隐私政策适用于 iOS 应用<strong>「那年 · That Year」</strong>（Bundle ID：<code>com.qishuo.thatyear</code>），包括应用本身以及本公开网站。</p>
+            <p>本政策不适用于 Apple 提供的系统服务，例如 iCloud 照片、App Store 或 iOS 系统设置。这些服务由 Apple 按其隐私政策处理。若你在系统相册中使用「最近删除」或 iCloud 照片，相关行为也由 iOS 与你的 iCloud 设置决定。</p>
+          </section>
+
+          <section id="collection">
+            <h2><span class="sec-no" aria-hidden="true">02</span>我们收集与不收集的信息</h2>
+            <p><strong>在 App 内，开发者不收集、不接收、不存储你的个人信息。</strong>具体来说：</p>
+            <ul class="check-list">
+              <li><strong>不设账号。</strong>无需注册、登录，也不需要提供姓名、手机号或邮箱。</li>
+              <li><strong>不上传照片或视频。</strong>照片、视频及其拍摄时间等元数据只在你的设备本地读取，用于展示、分组与整理，不会发送给开发者或第三方服务器。</li>
+              <li><strong>不收集设备标识符。</strong>不读取广告标识符（IDFA），不收集位置、通讯录、麦克风或相机数据。</li>
+              <li><strong>不接入第三方广告、统计、崩溃收集或社交 SDK。</strong>App 内没有广告，也没有使用行为分析。</li>
+              <li><strong>不追踪。</strong>不进行跨 App 或跨网站的追踪，不出售、出租或共享你的个人信息。</li>
+            </ul>
+            <div class="callout"><strong>唯一的例外：</strong>当你主动发邮件联系我们时，我们会收到你的邮箱地址和邮件内容。这些信息只用于回复咨询与排查问题，不会用于营销或追踪。</div>
+            <p>App 的隐私清单（<code>PrivacyInfo.xcprivacy</code>）声明不追踪用户、未收集数据类型；仅使用文件时间戳 API 处理 App 自己本地状态文件，不涉及照片内容或用户身份信息。</p>
+          </section>
+
+          <section id="photos">
+            <h2><span class="sec-no" aria-hidden="true">03</span>照片访问权限</h2>
+            <p>App 仅申请<strong>系统照片图库访问权限</strong>，支持「完整访问」或「仅选定照片」两种方式。读取权限用于在设备上回看和整理照片与视频；写入权限只在你于待删页明确确认清理后，用于把选中项目交给 iOS 移入系统「最近删除」。</p>
+            <p>读取媒体时，App 关闭了网络访问，不会为取回 iCloud 原片而主动下载。若某张原片只存在于 iCloud 且尚未下载到本机，它可能无法显示或被清理；App 不会因此联网获取它。</p>
+            <h3>不申请的其他权限</h3>
+            <p>1.0 版本不申请相机、麦克风、定位、通讯录或系统通知权限。App 不需要这些权限，也不会在后台采集你的活动。</p>
+            <h3>你可以随时改变授权</h3>
+            <p>前往 iOS「设置 › 那年 › 照片」，可选择「无」「选定照片」或「完整访问」。在 App 内也可以从「我的 › 设置 › 照片访问」打开系统设置；若当前是「选定照片」，浏览页与相册页会提供「仅显示你允许的照片 · 管理」入口，用于打开系统照片选择面板。</p>
+            <p>拒绝照片权限后，你仍可打开 App，但无法浏览或整理照片。App 会说明原因并提供前往系统设置的入口，不会绕过系统权限读取相册。</p>
+          </section>
+
+          <section id="local-data">
+            <h2><span class="sec-no" aria-hidden="true">04</span>仅保存在本机的内容</h2>
+            <p>为了让你下次打开时回到原来的位置，App 会在设备本地保存少量整理记录。它们不包含照片副本，也不会发送给开发者或第三方。</p>
+            <table class="data-table">
+              <thead>
+                <tr><th scope="col">保存内容</th><th scope="col">用途与位置</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">收藏</th><td>记录 App 内的收藏标记，不修改系统相册的「个人收藏」。保存在 App 沙盒内的本地状态文件。</td></tr>
+                <tr><th scope="row">待删标记与加入时间</th><td>用于在普通分组中隐藏待删项、计算到期提醒。只是本机标记，不移动系统相册成员。保存在本地状态文件。</td></tr>
+                <tr><th scope="row">浏览进度与会话</th><td>记住各分组与相册分类的浏览位置，便于下次继续。保存在本地状态文件。</td></tr>
+                <tr><th scope="row">提醒档位</th><td>记住你选择的提醒天数（默认 7 天，可改为 1、3、7、14、30 天或关闭）。保存在本地状态文件。</td></tr>
+                <tr><th scope="row">外观偏好</th><td>记住「跟随系统 / 浅色 / 深色」的选择。保存在系统的 UserDefaults 中。</td></tr>
+              </tbody>
+            </table>
+            <p><strong>卸载 App 后，上述记录随应用沙盒一并清除，App 无法再读取或恢复它们。</strong>设备备份中是否保留 App 数据，由 iOS 与你的备份设置决定；开发者没有这些数据的副本。</p>
+            <p>App 不创建照片副本，不把你的照片写入 App 自己的相册，也不同步修改系统「个人收藏」。</p>
+          </section>
+
+          <section id="deletion">
+            <h2><span class="sec-no" aria-hidden="true">05</span>删除如何发生</h2>
+            <p>左滑「待删」只是<strong>本机整理标记</strong>：照片仍留在系统相册，App 只是把该资产从普通浏览范围中隐藏。它不会自动删除任何照片，也不会清空系统「最近删除」。</p>
+            <p>真正删除需要经过以下步骤：</p>
+            <ol>
+              <li>你在「待删」页核对项目，点击「清理」。</li>
+              <li>App 内再次确认后，请求交给 iOS。</li>
+              <li>iOS 系统弹出删除确认框，你同意后，照片或视频才移入系统「最近删除」。</li>
+            </ol>
+            <div class="callout"><strong>提醒不是删除指令。</strong>待删到期后，App 只在应用内提示你确认清理；1.0 不发送系统通知，也不会因为到期而自动删除照片。你可以在「我的 › 设置 › 待删提醒」调整或关闭提醒。</div>
+            <p>如果 iCloud 照片已开启，系统删除可能同步到使用同一 Apple ID 的其它设备。这是 iOS 相册的同步行为，不是 App 上传或同步。App 不清空「最近删除」，不提供永久删除，也不保证照片一定可以恢复；恢复规则以系统「最近删除」为准。</p>
+            <p>若系统取消、失败或部分项目不可访问，App 只清除已核实的成功项，其余项目仍保留在待删中，不会伪造清理结果。</p>
+          </section>
+
+          <section id="network">
+            <h2><span class="sec-no" aria-hidden="true">06</span>网络、第三方与追踪</h2>
+            <p>App 自身不联网，不发起网络请求，不设开发者服务器，也不包含上传或下载照片的功能。App 不集成任何第三方广告、统计、崩溃收集或社交 SDK，不读取广告标识符，不进行追踪。</p>
+            <p>本公开网站是纯静态页面：页面本身不设置 Cookie，不运行统计脚本，也不加载外部字体或脚本。若你通过邮件联系我们，邮件服务商仅按邮件传输与安全所需处理相关信息。</p>
+            <p>App Store 的下载、账户与支付信息由 Apple 处理，适用 Apple 的隐私政策；开发者不会通过 App 获取你的 Apple ID 或支付信息。</p>
+          </section>
+
+          <section id="choices">
+            <h2><span class="sec-no" aria-hidden="true">07</span>你的选择与权利</h2>
+            <ul>
+              <li><strong>改变照片权限：</strong>随时在 iOS「设置 › 那年 › 照片」中调整，或选择仅允许部分照片。</li>
+              <li><strong>删除本地记录：</strong>卸载 App 即可清除收藏、待删标记、浏览进度与外观偏好。照片本身由系统相册管理，卸载 App 不会删除你的照片。</li>
+              <li><strong>了解或删除邮件信息：</strong>如果你曾主动联系我们，可以再次发邮件要求删除往来邮件。由于 App 不设账号、没有服务器侧个人数据，开发者没有可供查询或导出的用户资料。</li>
+            </ul>
+          </section>
+
+          <section id="children">
+            <h2><span class="sec-no" aria-hidden="true">08</span>儿童隐私</h2>
+            <p>本 App 不设账号，也不收集任何个人信息，因此不会收集儿童的个人信息。App 不提供公开社交、用户生成内容或广告。若你未满 14 周岁，请在监护人的同意和指导下使用。</p>
+          </section>
+
+          <section id="changes">
+            <h2><span class="sec-no" aria-hidden="true">09</span>政策更新</h2>
+            <p>如果 App 的功能或数据处理方式发生变化，我们会更新本页并修改顶部的「最后更新」日期。涉及重大变更时，会在本页显著说明。建议你在更新 App 后回来看一眼本政策。</p>
+            <p>本政策为简体中文版本。若未来提供其他语言的翻译版本，内容以简体中文版本为准。</p>
+          </section>
+
+          <section id="contact">
+            <h2><span class="sec-no" aria-hidden="true">10</span>联系我们</h2>
+            <p>对隐私政策、照片权限或本地数据有疑问，欢迎发邮件联系我们。请在邮件中说明你的设备型号、iOS 版本与 App 版本，便于定位问题。</p>
+            <div class="contact-card">
+              <p><strong>那年 · That Year 支持</strong><br><a class="contact-email" href="mailto:340690100@qq.com">340690100@qq.com</a></p>
+              <a class="button primary" href="mailto:340690100@qq.com">写邮件给我们</a>
+              <p class="contact-note">我们会在看到邮件后尽快回复。请不要在邮件中发送包含敏感内容的原始照片；如确需说明界面问题，可使用不含个人信息的截图。</p>
+            </div>
+          </section>
+        </article>
+
+        <aside class="policy-aside" aria-label="政策导航与版本信息">
+          <div class="aside-card">
+            <p class="aside-label">本页目录</p>
+            <ol class="toc">
+              <li><a href="#scope"><span class="n">01</span>适用范围</a></li>
+              <li><a href="#collection"><span class="n">02</span>收集与不收集</a></li>
+              <li><a href="#photos"><span class="n">03</span>照片访问权限</a></li>
+              <li><a href="#local-data"><span class="n">04</span>本机保存的内容</a></li>
+              <li><a href="#deletion"><span class="n">05</span>删除如何发生</a></li>
+              <li><a href="#network"><span class="n">06</span>网络与第三方</a></li>
+              <li><a href="#choices"><span class="n">07</span>你的选择与权利</a></li>
+              <li><a href="#children"><span class="n">08</span>儿童隐私</a></li>
+              <li><a href="#changes"><span class="n">09</span>政策更新</a></li>
+              <li><a href="#contact"><span class="n">10</span>联系我们</a></li>
+            </ol>
+          </div>
+          <div class="aside-card">
+            <p class="aside-label">版本信息</p>
+            <p class="aside-fact"><strong>那年 · That Year 1.0（1）</strong>Bundle ID<br><code>com.qishuo.thatyear</code></p>
+          </div>
+          <div class="aside-card">
+            <p class="aside-label">快速联系</p>
+            <p class="aside-fact">隐私或权限问题，直接写信给我们。</p>
+            <a class="button secondary" href="mailto:340690100@qq.com">340690100@qq.com</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-row">
+        <div class="footer-brand">
+          <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#2A2A2E"/>
+            <rect x="14" y="14" width="36" height="36" rx="9" fill="#E8E8EA"/>
+            <rect x="21" y="21" width="22" height="22" rx="4" fill="#2A2A2E"/>
+            <path d="M21 36c8 0 12-2 22-5v6a3 3 0 0 1-3 3H24a3 3 0 0 1-3-3z" fill="#D4A35C"/>
+          </svg>
+          <div><strong>那年 · That Year</strong><span>照片回忆与手动整理</span></div>
+        </div>
+        <nav class="footer-links" aria-label="页脚导航">
+          <a href="#top">首页</a>
+          <a href="#top">隐私政策</a>
+          <a href="https://ilfocus.github.io/app_support/index.html">技术支持</a>
+          <a href="mailto:340690100@qq.com">340690100@qq.com</a>
+        </nav>
+      </div>
+      <p class="footer-legal">© 2026 那年 · That Year · 仅在设备上处理照片</p>
+    </div>
+  </footer>
+</body>
+</html>
