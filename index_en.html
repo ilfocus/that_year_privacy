@@ -1,0 +1,633 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f4f4f2" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0c0c0d" media="(prefers-color-scheme: dark)">
+  <title>Privacy Policy · That Year</title>
+  <meta name="description" content="That Year privacy policy: no account, no network access, no upload of photos or videos, no third-party ads or analytics SDKs, no tracking. Favorites, pending-deletion marks and browsing progress stay on your device.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%232A2A2E'/%3E%3Crect%20x='14'%20y='14'%20width='36'%20height='36'%20rx='9'%20fill='%23E8E8EA'/%3E%3Crect%20x='21'%20y='21'%20width='22'%20height='22'%20rx='4'%20fill='%232A2A2E'/%3E%3Cpath%20d='M21%2036c8%200%2012-2%2022-5v6a3%203%200%200%201-3%203H24a3%203%200%200%201-3-3z'%20fill='%23D4A35C'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f4f2;
+      --bg-elev: #fcfcfa;
+      --surface: #ffffff;
+      --surface-2: #fafaf8;
+      --fill: #efefec;
+      --ink: #151514;
+      --ink-2: #4c4c49;
+      --ink-3: #6b6b63;
+      --separator: rgba(20, 20, 18, .09);
+      --separator-strong: rgba(20, 20, 18, .17);
+      --accent: #8a5a2b;
+      --accent-strong: #754a22;
+      --accent-fill: #8a5a2b;
+      --accent-on: #fff9f0;
+      --accent-soft: rgba(138, 90, 43, .10);
+      --danger: #b04532;
+      --danger-soft: rgba(176, 69, 50, .09);
+      --focus: #8a5a2b;
+      --header: rgba(244, 244, 242, .86);
+      --wash: rgba(20, 20, 18, .035);
+      --shadow-soft: 0 1px 2px rgba(20, 20, 18, .05), 0 14px 34px -22px rgba(20, 20, 18, .25);
+      --radius: 16px;
+      --wrap: 1120px;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0c0c0d;
+        --bg-elev: #141415;
+        --surface: #1a1a1c;
+        --surface-2: #202023;
+        --fill: #27272a;
+        --ink: #f4f1eb;
+        --ink-2: #b9b5ad;
+        --ink-3: #8e8a82;
+        --separator: rgba(255, 255, 255, .10);
+        --separator-strong: rgba(255, 255, 255, .20);
+        --accent: #e0a960;
+        --accent-strong: #edbb79;
+        --accent-fill: #d7a159;
+        --accent-on: #1c1408;
+        --accent-soft: rgba(224, 169, 96, .14);
+        --danger: #e58f79;
+        --danger-soft: rgba(229, 143, 121, .13);
+        --focus: #e0a960;
+        --header: rgba(12, 12, 13, .84);
+        --wash: rgba(255, 255, 255, .035);
+        --shadow-soft: 0 1px 2px rgba(0, 0, 0, .22), 0 14px 34px -18px rgba(0, 0, 0, .55);
+      }
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+      font-size: 16px;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(58rem 42rem at 88% -8%, var(--accent-soft), transparent 64%),
+        radial-gradient(48rem 34rem at -12% 42%, var(--wash), transparent 70%);
+    }
+    ::selection { background: var(--accent); color: var(--accent-on); }
+    a {
+      color: var(--accent-strong);
+      text-decoration-line: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: .2em;
+    }
+    a:hover { color: var(--accent); }
+    :focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; border-radius: 4px; }
+    img, svg { display: block; max-width: 100%; }
+    p, h1, h2, h3, ul, ol { margin-top: 0; }
+    h1, h2, h3 { text-wrap: balance; }
+    .wrap { width: min(var(--wrap), calc(100% - 48px)); margin-inline: auto; }
+    .skip-link {
+      position: fixed;
+      left: 16px;
+      top: -72px;
+      z-index: 100;
+      padding: 10px 16px;
+      border-radius: 9px;
+      background: var(--ink);
+      color: var(--bg);
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .skip-link:focus { top: 12px; }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--header);
+      border-bottom: 1px solid var(--separator);
+      -webkit-backdrop-filter: saturate(180%) blur(20px);
+      backdrop-filter: saturate(180%) blur(20px);
+    }
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      min-height: 72px;
+    }
+    .brand { display: inline-flex; align-items: center; gap: 11px; min-height: 44px; color: var(--ink); text-decoration: none; flex: none; }
+    .brand:hover { color: var(--ink); }
+    .brand-mark { width: 36px; height: 36px; border-radius: 10px; box-shadow: 0 1px 2px rgba(20, 20, 18, .16); flex: none; }
+    .brand-text { display: grid; line-height: 1.15; gap: 2px; }
+    .brand-text strong { font-size: 15px; font-weight: 650; letter-spacing: .04em; }
+    .brand-text small { color: var(--ink-3); font-size: 9px; font-weight: 600; letter-spacing: .22em; }
+    .site-nav { display: flex; align-items: center; gap: 2px; }
+    .site-nav a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 0 13px;
+      border-radius: 999px;
+      color: var(--ink-2);
+      font-size: 14px;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background-color .18s ease, color .18s ease;
+    }
+    .site-nav a:hover { background: var(--fill); color: var(--ink); }
+    .site-nav a[aria-current="page"] { background: var(--accent-soft); color: var(--accent-strong); font-weight: 600; }
+
+    /* Language switch */
+    .lang-switch {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 2px;
+      margin: 0 0 22px;
+      padding: 3px;
+      border: 1px solid var(--separator);
+      border-radius: 999px;
+      background: var(--surface);
+    }
+    .lang-switch a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 34px;
+      padding: 0 13px;
+      border-radius: 999px;
+      color: var(--ink-3);
+      font-size: 12.5px;
+      font-weight: 600;
+      line-height: 1;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background-color .18s ease, color .18s ease;
+    }
+    .lang-switch a:hover { background: var(--fill); color: var(--ink); }
+    .lang-switch a[aria-current="page"] { background: var(--accent-soft); color: var(--accent-strong); }
+
+    /* Shared type */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin: 0;
+      color: var(--ink-3);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+    .eyebrow::before { content: ""; width: 24px; height: 1px; background: var(--accent); flex: none; }
+    .nowrap { white-space: nowrap; }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 0 18px;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background-color .18s ease, border-color .18s ease, color .18s ease, transform .18s ease;
+    }
+    .button:hover { transform: translateY(-1px); }
+    .button.primary { background: var(--accent-fill); color: var(--accent-on); }
+    .button.primary:hover { background: var(--accent-strong); color: var(--accent-on); }
+    .button.secondary { background: var(--surface); border-color: var(--separator-strong); color: var(--ink); }
+    .button.secondary:hover { background: var(--surface-2); color: var(--ink); }
+
+    /* Page hero */
+    .page-hero { padding: clamp(56px, 8vw, 98px) 0 clamp(34px, 5vw, 56px); border-bottom: 1px solid var(--separator); }
+    .page-hero h1 {
+      max-width: 12em;
+      margin: 16px 0 20px;
+      font-size: clamp(2.4rem, 5.2vw, 4.35rem);
+      font-weight: 600;
+      line-height: 1.12;
+      letter-spacing: -.035em;
+    }
+    .page-hero h1 .accent { color: var(--accent); }
+    .page-hero .lede { max-width: 46em; margin: 0; font-size: clamp(16px, 1.8vw, 19px); line-height: 1.82; }
+    .page-meta { display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 24px 0 0; padding: 0; list-style: none; color: var(--ink-3); font-size: 12.5px; }
+    .page-meta li { display: inline-flex; align-items: center; gap: 8px; }
+    .page-meta li::before { content: ""; width: 4px; height: 4px; border-radius: 50%; background: var(--accent); flex: none; }
+    .summary-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 11px; margin-top: 30px; }
+    .summary-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 15px 15px 14px;
+      border: 1px solid var(--separator);
+      border-radius: 14px;
+      background: var(--surface);
+    }
+    .summary-check {
+      display: grid;
+      place-items: center;
+      width: 21px;
+      height: 21px;
+      flex: none;
+      margin-top: 1px;
+      border-radius: 50%;
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .summary-item strong { display: block; color: var(--ink); font-size: 13.5px; line-height: 1.5; }
+    .summary-item span:not(.summary-check) { display: block; color: var(--ink-3); font-size: 12px; line-height: 1.55; }
+
+    /* Policy layout */
+    .policy-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 252px;
+      gap: clamp(40px, 7vw, 84px);
+      align-items: start;
+      padding: clamp(40px, 6vw, 72px) 0 8px;
+    }
+    .policy-content { max-width: 770px; min-width: 0; }
+    .policy-content section { padding-bottom: 36px; margin-bottom: 36px; border-bottom: 1px solid var(--separator); scroll-margin-top: 96px; }
+    .policy-content section:last-child { padding-bottom: 0; margin-bottom: 0; border-bottom: 0; }
+    .policy-content h2 {
+      display: flex;
+      align-items: baseline;
+      gap: 11px;
+      margin: 0 0 15px;
+      font-size: clamp(21px, 2.6vw, 27px);
+      font-weight: 600;
+      line-height: 1.4;
+      letter-spacing: -.02em;
+    }
+    .sec-no { color: var(--accent); font-size: 11px; font-weight: 600; letter-spacing: .14em; font-variant-numeric: tabular-nums; }
+    .policy-content h3 { margin: 23px 0 8px; font-size: 16px; font-weight: 600; line-height: 1.55; }
+    .policy-content p { margin: 0 0 14px; color: var(--ink-2); font-size: 15.5px; line-height: 1.86; }
+    .policy-content p:last-child { margin-bottom: 0; }
+    .policy-content strong { color: var(--ink); font-weight: 600; }
+    .policy-content ul { margin: 0 0 16px; padding-left: 1.2em; color: var(--ink-2); font-size: 15.5px; line-height: 1.85; }
+    .policy-content li { margin: 7px 0; padding-left: 2px; }
+    .policy-content li::marker { color: var(--accent); }
+    .policy-content code {
+      padding: .14em .38em;
+      border: 1px solid var(--separator);
+      border-radius: 5px;
+      background: var(--surface-2);
+      color: var(--ink);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: .9em;
+      overflow-wrap: anywhere;
+    }
+    .check-list { list-style: none; padding: 0 !important; }
+    .check-list li { position: relative; padding-left: 27px; }
+    .check-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: .18em;
+      display: grid;
+      place-items: center;
+      width: 17px;
+      height: 17px;
+      border-radius: 50%;
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+      font-size: 10px;
+      font-weight: 700;
+      line-height: 1;
+    }
+    .callout {
+      margin: 22px 0;
+      padding: 17px 19px;
+      border: 1px solid var(--separator);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 13px 13px 0;
+      background: var(--accent-soft);
+      color: var(--ink);
+      font-size: 14.5px;
+      line-height: 1.82;
+    }
+    .callout strong { font-weight: 600; }
+    .data-table { width: 100%; margin: 20px 0 18px; border-collapse: collapse; font-size: 14px; line-height: 1.7; }
+    .data-table th, .data-table td { padding: 13px 0; border-bottom: 1px solid var(--separator); text-align: left; vertical-align: top; }
+    .data-table th { width: 27%; padding-right: 18px; color: var(--ink); font-weight: 600; }
+    .data-table td { color: var(--ink-2); }
+    .data-table tr:last-child th, .data-table tr:last-child td { border-bottom: 0; }
+    .contact-card {
+      margin-top: 20px;
+      padding: 22px;
+      border: 1px solid var(--separator);
+      border-radius: 18px;
+      background: var(--surface);
+      box-shadow: var(--shadow-soft);
+    }
+    .contact-card p { margin-bottom: 14px; font-size: 14.5px; }
+    .contact-email {
+      display: inline-block;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 15px;
+      font-weight: 600;
+      overflow-wrap: anywhere;
+    }
+    .contact-note { margin-top: 14px !important; margin-bottom: 0 !important; color: var(--ink-3) !important; font-size: 12.5px !important; line-height: 1.7 !important; }
+
+    /* Aside */
+    .policy-aside { position: sticky; top: 96px; display: grid; gap: 14px; min-width: 0; }
+    .aside-card { padding: 17px 18px; border: 1px solid var(--separator); border-radius: 15px; background: var(--surface); }
+    .aside-label { margin: 0 0 9px; color: var(--ink-3); font-size: 10.5px; font-weight: 600; letter-spacing: .15em; text-transform: uppercase; }
+    .toc { margin: 0; padding: 0; list-style: none; font-size: 12.5px; line-height: 1.45; }
+    .toc li + li { margin-top: 1px; }
+    .toc a { display: flex; gap: 8px; padding: 7px 0; color: var(--ink-2); text-decoration: none; }
+    .toc a:hover { color: var(--accent-strong); }
+    .toc .n { width: 17px; flex: none; color: var(--ink-3); font-size: 10px; font-variant-numeric: tabular-nums; }
+    .aside-fact { margin: 0; color: var(--ink-2); font-size: 12.5px; line-height: 1.8; }
+    .aside-fact strong { display: block; color: var(--ink); font-size: 14px; font-weight: 600; }
+    .aside-fact code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px; overflow-wrap: anywhere; }
+    .aside-card .button { width: 100%; min-height: 42px; margin-top: 11px; padding-inline: 12px; font-size: 13px; }
+
+    /* Footer */
+    .site-footer { margin-top: clamp(50px, 8vw, 90px); border-top: 1px solid var(--separator); padding: 34px 0 44px; }
+    .footer-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 26px; flex-wrap: wrap; }
+    .footer-brand { display: flex; align-items: center; gap: 11px; }
+    .footer-brand .brand-mark { width: 30px; height: 30px; border-radius: 8px; }
+    .footer-brand strong { display: block; font-size: 13px; font-weight: 600; letter-spacing: .04em; }
+    .footer-brand span { display: block; color: var(--ink-3); font-size: 12px; }
+    .footer-links { display: flex; flex-wrap: wrap; gap: 7px 20px; padding-top: 3px; font-size: 13px; }
+    .footer-links a { color: var(--ink-2); text-decoration: none; }
+    .footer-links a:hover { color: var(--accent-strong); text-decoration: underline; }
+    .footer-legal { margin: 26px 0 0; color: var(--ink-3); font-size: 12px; }
+
+    @media (max-width: 980px) {
+      .policy-layout { grid-template-columns: 1fr; gap: 28px; }
+      .policy-aside { position: static; order: -1; grid-template-columns: 1fr 1fr; align-items: start; }
+      .policy-aside .aside-card:first-child { grid-row: span 2; }
+      .summary-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 720px) {
+      .wrap { width: min(var(--wrap), calc(100% - 40px)); }
+      .header-inner { min-height: 64px; }
+      .brand-text small { display: none; }
+      .site-nav a { padding: 0 10px; font-size: 13px; }
+      .policy-aside { grid-template-columns: 1fr; }
+      .policy-aside .aside-card:first-child { grid-row: auto; }
+      .policy-aside .aside-card:not(:first-child) { display: none; }
+      .data-table, .data-table tbody, .data-table tr, .data-table th, .data-table td { display: block; width: 100%; }
+      .data-table thead { display: none; }
+      .data-table tr { padding: 13px 0; border-bottom: 1px solid var(--separator); }
+      .data-table tr:last-child { border-bottom: 0; }
+      .data-table th, .data-table td { padding: 0; border: 0; }
+      .data-table th { margin-bottom: 2px; }
+    }
+    @media (max-width: 520px) {
+      .wrap { width: calc(100% - 36px); }
+      .site-nav { gap: 0; }
+      .site-nav a { padding: 0 8px; font-size: 12.5px; }
+      .brand { gap: 8px; }
+      .brand-mark { width: 32px; height: 32px; }
+      .page-hero h1 { font-size: clamp(2.2rem, 11vw, 3.2rem); }
+      .summary-grid { gap: 9px; }
+      .summary-item { padding: 13px 12px; }
+      .policy-content p, .policy-content ul { font-size: 15px; }
+      .footer-row { display: block; }
+      .footer-links { margin-top: 20px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+      .button:hover { transform: none; }
+    }
+    @media print {
+      .site-header, .site-footer, .policy-aside, .skip-link { display: none !important; }
+      body { background: #fff; color: #000; }
+      body::before { display: none; }
+      .page-hero, .policy-layout { padding-top: 0; }
+      .policy-content section { break-inside: avoid; }
+      a { color: #000; }
+    }
+  </style>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./index.html" aria-label="That Year home">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="14" fill="#2A2A2E"/>
+          <rect x="14" y="14" width="36" height="36" rx="9" fill="#E8E8EA"/>
+          <rect x="21" y="21" width="22" height="22" rx="4" fill="#2A2A2E"/>
+          <path d="M21 36c8 0 12-2 22-5v6a3 3 0 0 1-3 3H24a3 3 0 0 1-3-3z" fill="#D4A35C"/>
+        </svg>
+        <span class="brand-text"><strong>That Year</strong><small>PHOTO MEMORIES</small></span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="./index.html">Home</a>
+        <a href="./index_en.html" aria-current="page">Privacy Policy</a>
+        <a href="https://ilfocus.github.io/app_support/index.html">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <header class="page-hero">
+        <nav class="lang-switch" aria-label="Language / 語言">
+          <a href="./index.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+          <a href="./index_hant.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+          <a href="./index_en.html" hreflang="en" lang="en" aria-current="page">English</a>
+        </nav>
+        <p class="eyebrow">Privacy · Policy</p>
+        <h1>Your photos stay <span class="accent">on your device. Only.</span></h1>
+        <p class="lede">This policy explains how That Year handles your photos, permissions, and on-device organizing records. In one sentence: there is no account, <span class="nowrap">no network access</span>, no upload of any photo, video, or metadata, no third-party advertising or analytics SDK, and no tracking.</p>
+        <ul class="page-meta" aria-label="Policy information">
+          <li>Last updated: December 3, 2026</li>
+          <li>Effective: December 3, 2026</li>
+          <li>Product: That Year</li>
+          <li>Version: 1.0 (1)</li>
+        </ul>
+
+        <div class="summary-grid" aria-label="Privacy highlights">
+          <div class="summary-item"><span class="summary-check" aria-hidden="true">✓</span><div><strong>No account</strong><span>No sign-up or login</span></div></div>
+          <div class="summary-item"><span class="summary-check" aria-hidden="true">✓</span><div><strong>No network · No upload</strong><span>Photos, videos, metadata</span></div></div>
+          <div class="summary-item"><span class="summary-check" aria-hidden="true">✓</span><div><strong>No ads or analytics SDKs</strong><span>No third-party tracking</span></div></div>
+          <div class="summary-item"><span class="summary-check" aria-hidden="true">✓</span><div><strong>On-device only</strong><span>Favorites, pending deletion, progress</span></div></div>
+        </div>
+      </header>
+
+      <div class="policy-layout">
+        <article class="policy-content">
+          <section id="scope">
+            <h2><span class="sec-no" aria-hidden="true">01</span>Scope</h2>
+            <p>This Privacy Policy applies to the iOS app <strong>That Year</strong> (Bundle ID: <code>com.qishuo.thatyear</code>), including the app itself and this public website.</p>
+            <p>This policy does not cover Apple system services such as iCloud Photos, the App Store, or iOS Settings. Those services are handled by Apple under its own privacy policy. If you use Recently Deleted or iCloud Photos in the system photo library, that behavior is also governed by iOS and your iCloud settings.</p>
+          </section>
+
+          <section id="collection">
+            <h2><span class="sec-no" aria-hidden="true">02</span>Information we collect and do not collect</h2>
+            <p><strong>Inside the app, the developer does not collect, receive, or store your personal information.</strong> Specifically:</p>
+            <ul class="check-list">
+              <li><strong>No account.</strong> No registration or login is required, and you do not need to provide a name, phone number, or email address.</li>
+              <li><strong>No upload of photos or videos.</strong> Photos, videos, and metadata such as capture time are read only on your device for display, grouping, and organizing. They are never sent to the developer or any third-party server.</li>
+              <li><strong>No device identifiers.</strong> The app does not read the advertising identifier (IDFA) and does not collect location, contacts, microphone, or camera data.</li>
+              <li><strong>No third-party advertising, analytics, crash-reporting, or social SDKs.</strong> There are no ads in the app and no usage analytics.</li>
+              <li><strong>No tracking.</strong> There is no tracking across apps or websites, and your personal information is not sold, rented, or shared.</li>
+            </ul>
+            <div class="callout"><strong>The only exception:</strong> if you email us on your own initiative, we receive your email address and the content of your message. That information is used only to reply and troubleshoot, never for marketing or tracking.</div>
+            <p>The app's privacy manifest (<code>PrivacyInfo.xcprivacy</code>) declares that it does not track users and collects no data types. It uses only a file-timestamp API to handle the app's own local state files; this does not involve photo content or user identity.</p>
+          </section>
+
+          <section id="photos">
+            <h2><span class="sec-no" aria-hidden="true">03</span>Photo access</h2>
+            <p>The app requests only <strong>access to the system photo library</strong>, and supports both Full Access and Selected Photos. Read access is used to view and organize photos and videos on your device. Write access is used only after you explicitly confirm cleanup on the Pending Deletion page, to hand the selected items to iOS so they can be moved to Recently Deleted.</p>
+            <p>When reading media, the app has network access disabled and will not download originals from iCloud on its own. If an original exists only in iCloud and has not been downloaded to this device, it may not display or may not be cleaned up; the app will not go online to fetch it.</p>
+            <h3>Other permissions not requested</h3>
+            <p>Version 1.0 does not request camera, microphone, location, contacts, or system notification permission. The app does not need them and does not collect your activity in the background.</p>
+            <h3>You can change authorization at any time</h3>
+            <p>Go to iOS Settings › That Year › Photos and choose None, Selected Photos, or Full Access. In the app, you can also open system settings from Me › Settings › Photo Access. If the current setting is Selected Photos, the browse and albums pages offer a “Show only allowed photos · Manage” entry that opens the system photo picker.</p>
+            <p>If you deny photo access, you can still open the app but cannot browse or organize photos. The app explains why and offers a link to system settings; it never bypasses system permission to read your library.</p>
+          </section>
+
+          <section id="local-data">
+            <h2><span class="sec-no" aria-hidden="true">04</span>Content stored only on this device</h2>
+            <p>To return you to where you left off, the app saves a small amount of organizing data locally. It contains no copies of your photos and is never sent to the developer or third parties.</p>
+            <table class="data-table">
+              <thead>
+                <tr><th scope="col">What is stored</th><th scope="col">Purpose and location</th></tr>
+              </thead>
+              <tbody>
+                <tr><th scope="row">Favorites</th><td>Records in-app favorite marks; does not change Favorites in the system photo library. Stored in a local state file inside the app sandbox.</td></tr>
+                <tr><th scope="row">Pending deletion marks and dates</th><td>Used to hide pending items from normal groups and to calculate reminders. These are local marks only; system library members are not moved. Stored in a local state file.</td></tr>
+                <tr><th scope="row">Browsing progress and sessions</th><td>Remembers your position in each group and album category so you can continue next time. Stored in a local state file.</td></tr>
+                <tr><th scope="row">Reminder interval</th><td>Remembers the reminder interval you choose (7 days by default; can be set to 1, 3, 7, 14, or 30 days, or turned off). Stored in a local state file.</td></tr>
+                <tr><th scope="row">Appearance preference</th><td>Remembers your choice of Follow System / Light / Dark. Stored in the system UserDefaults.</td></tr>
+              </tbody>
+            </table>
+            <p><strong>If you uninstall the app, these records are removed with the app sandbox, and the app can no longer read or restore them.</strong> Whether app data remains in a device backup depends on iOS and your backup settings; the developer has no copy of that data.</p>
+            <p>The app does not create copies of your photos, does not write your photos into its own album, and does not change the system Favorites.</p>
+          </section>
+
+          <section id="deletion">
+            <h2><span class="sec-no" aria-hidden="true">05</span>How deletion happens</h2>
+            <p>Swiping left into Pending Deletion is only a <strong>local organizing mark</strong>: the photo remains in the system library, and the app merely hides that asset from normal browsing. It never deletes any photo automatically and never empties the system Recently Deleted album.</p>
+            <p>Actual deletion requires the following steps:</p>
+            <ol>
+              <li>You review items on the Pending Deletion page and tap Clean Up.</li>
+              <li>After a second in-app confirmation, the request is handed to iOS.</li>
+              <li>iOS shows its deletion confirmation; only after you agree is the photo or video moved to the system Recently Deleted album.</li>
+            </ol>
+            <div class="callout"><strong>A reminder is not a deletion command.</strong> When a pending item reaches its reminder date, the app only prompts you in-app to confirm cleanup. Version 1.0 does not send system notifications and never deletes photos automatically because a reminder is due. You can adjust or turn off reminders in Me › Settings › Pending Deletion Reminders.</div>
+            <p>If iCloud Photos is enabled, a system deletion may sync to other devices using the same Apple ID. That is iOS photo library sync behavior, not an upload or sync by the app. The app does not empty Recently Deleted, does not offer permanent deletion, and does not guarantee that a photo can be recovered; recovery rules follow the system Recently Deleted album.</p>
+            <p>If the system cancels or fails, or some items are inaccessible, the app clears only the items confirmed successful; the rest remain in Pending Deletion, and the app never fabricates a cleanup result.</p>
+          </section>
+
+          <section id="network">
+            <h2><span class="sec-no" aria-hidden="true">06</span>Network, third parties, and tracking</h2>
+            <p>The app itself does not access the network, make network requests, or use any developer server, and it contains no feature for uploading or downloading photos. The app integrates no third-party advertising, analytics, crash-reporting, or social SDKs, does not read the advertising identifier, and does not track you.</p>
+            <p>This public website is a purely static page: it sets no cookies, runs no analytics scripts, and loads no external fonts or scripts. If you contact us by email, the email provider processes the relevant information only as needed for email delivery and security.</p>
+            <p>Downloads, account, and payment information in the App Store are handled by Apple under Apple's privacy policy; the developer does not obtain your Apple ID or payment information through the app.</p>
+          </section>
+
+          <section id="choices">
+            <h2><span class="sec-no" aria-hidden="true">07</span>Your choices and rights</h2>
+            <ul>
+              <li><strong>Change photo permission:</strong> adjust it at any time in iOS Settings › That Year › Photos, or allow only selected photos.</li>
+              <li><strong>Delete local records:</strong> uninstalling the app clears favorites, pending deletion marks, browsing progress, and appearance preference. Your photos are managed by the system photo library; uninstalling the app does not delete them.</li>
+              <li><strong>Learn about or delete email information:</strong> if you have contacted us, you can email again to request deletion of the correspondence. Because the app has no account and no server-side personal data, the developer has no user profile to look up or export.</li>
+            </ul>
+          </section>
+
+          <section id="children">
+            <h2><span class="sec-no" aria-hidden="true">08</span>Children's privacy</h2>
+            <p>The app has no account and collects no personal information, so it does not collect personal information from children. The app offers no public social features, user-generated content, or advertising. If you are under 14, please use the app with the consent and guidance of a guardian.</p>
+          </section>
+
+          <section id="changes">
+            <h2><span class="sec-no" aria-hidden="true">09</span>Policy updates</h2>
+            <p>If the app's features or data practices change, we will update this page and revise the “Last updated” date at the top. We will highlight material changes on this page. We recommend reviewing this policy after you update the app.</p>
+            <p>This policy is provided in Simplified Chinese. If translated versions are provided in the future, the Simplified Chinese version will prevail.</p>
+          </section>
+
+          <section id="contact">
+            <h2><span class="sec-no" aria-hidden="true">10</span>Contact us</h2>
+            <p>If you have questions about this privacy policy, photo permissions, or local data, please email us. Include your device model, iOS version, and app version so we can diagnose the issue.</p>
+            <div class="contact-card">
+              <p><strong>That Year Support</strong><br><a class="contact-email" href="mailto:340690100@qq.com">340690100@qq.com</a></p>
+              <a class="button primary" href="mailto:340690100@qq.com">Email us</a>
+              <p class="contact-note">We reply as soon as we can. Please do not send original photos containing sensitive content. If you need to illustrate a UI issue, a screenshot without personal information is fine.</p>
+            </div>
+          </section>
+        </article>
+
+        <aside class="policy-aside" aria-label="Policy navigation and version information">
+          <div class="aside-card">
+            <p class="aside-label">On this page</p>
+            <ol class="toc">
+              <li><a href="#scope"><span class="n">01</span>Scope</a></li>
+              <li><a href="#collection"><span class="n">02</span>Collection</a></li>
+              <li><a href="#photos"><span class="n">03</span>Photo access</a></li>
+              <li><a href="#local-data"><span class="n">04</span>On-device data</a></li>
+              <li><a href="#deletion"><span class="n">05</span>Deletion</a></li>
+              <li><a href="#network"><span class="n">06</span>Network &amp; third parties</a></li>
+              <li><a href="#choices"><span class="n">07</span>Your choices</a></li>
+              <li><a href="#children"><span class="n">08</span>Children's privacy</a></li>
+              <li><a href="#changes"><span class="n">09</span>Policy updates</a></li>
+              <li><a href="#contact"><span class="n">10</span>Contact</a></li>
+            </ol>
+          </div>
+          <div class="aside-card">
+            <p class="aside-label">Version</p>
+            <p class="aside-fact"><strong>That Year 1.0 (1)</strong>Bundle ID<br><code>com.qishuo.thatyear</code></p>
+          </div>
+          <div class="aside-card">
+            <p class="aside-label">Quick contact</p>
+            <p class="aside-fact">Questions about privacy or permissions? Email us directly.</p>
+            <a class="button secondary" href="mailto:340690100@qq.com">340690100@qq.com</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-row">
+        <div class="footer-brand">
+          <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+            <rect width="64" height="64" rx="14" fill="#2A2A2E"/>
+            <rect x="14" y="14" width="36" height="36" rx="9" fill="#E8E8EA"/>
+            <rect x="21" y="21" width="22" height="22" rx="4" fill="#2A2A2E"/>
+            <path d="M21 36c8 0 12-2 22-5v6a3 3 0 0 1-3 3H24a3 3 0 0 1-3-3z" fill="#D4A35C"/>
+          </svg>
+          <div><strong>That Year</strong><span>Photo memories and manual organizing</span></div>
+        </div>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="./index.html">Home</a>
+          <a href="./index_en.html">Privacy Policy</a>
+          <a href="https://ilfocus.github.io/app_support/index.html">Support</a>
+          <a href="mailto:340690100@qq.com">340690100@qq.com</a>
+        </nav>
+      </div>
+      <p class="footer-legal">© 2026 That Year · Photos processed only on your device</p>
+    </div>
+  </footer>
+</body>
+</html>
